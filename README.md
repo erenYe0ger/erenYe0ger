@@ -1,4 +1,4 @@
-# Hi, I'm Goutam Kumar Mukherjee 👋
+# Hi, I'm Goutam Mukherjee 👋
 
 ### Software Engineer | AI/ML Enthusiast | Competitive Programmer
 
